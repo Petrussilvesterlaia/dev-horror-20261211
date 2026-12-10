@@ -1,0 +1,1 @@
+The pager woke me at 3:07 in the morning for a production deploy I never made, and the audit log showed my own account approving it — timestamped twelve minutes from now.
